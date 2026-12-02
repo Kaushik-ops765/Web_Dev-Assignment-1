@@ -1,0 +1,255 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #8e1b1b;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #ffd166;
+}
+
+/* Home Section */
+#home {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ff9933, #fff0d9, #138808);
+}
+
+#home h1 {
+    font-size: 45px;
+    color: #8e1b1b;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+#home img {
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px #0003;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 19px;
+    font-weight: bold;
+    color: #542323;
+}
+
+/* Common Section Styling */
+section:not(#home) {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+}
+
+section h2 {
+    color: #a52a2a;
+    font-size: 28px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #ff9933;
+    padding-bottom: 8px;
+}
+
+/* About Section */
+#about p {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+#about ul {
+    padding-left: 30px;
+}
+
+#about li {
+    padding: 5px 0;
+    font-size: 17px;
+}
+
+#about li::marker {
+    color: #e67e22;
+}
+
+/* Schedule Table */
+#schedule table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: left;
+}
+
+#schedule th {
+    background-color: #8e1b1b;
+    color: white;
+}
+
+#schedule th,
+#schedule td {
+    border: 1px solid #ddd;
+    padding: 14px;
+}
+
+#schedule tr:nth-child(even) {
+    background-color: #fff0d9;
+}
+
+#schedule tr:hover {
+    background-color: #ffe1bb;
+}
+
+/* Registration Form */
+#registration form {
+    margin-top: 20px;
+}
+
+#registration label {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+#registration input[type="text"],
+#registration input[type="email"],
+#registration input[type="number"],
+#registration select,
+#registration textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #fffdf9;
+}
+
+#registration input:focus,
+#registration select:focus,
+#registration textarea:focus {
+    outline: none;
+    border-color: #e67e22;
+    box-shadow: 0 0 5px #e67e2240;
+}
+
+#registration input[type="radio"] {
+    margin: 8px;
+    accent-color: #a52a2a;
+}
+
+#registration textarea {
+    resize: vertical;
+    max-width: 100%;
+}
+
+/* Buttons */
+#registration button {
+    padding: 12px 25px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#registration button[type="submit"] {
+    background-color: #8e1b1b;
+    color: white;
+}
+
+#registration button[type="submit"]:hover {
+    background-color: #b83232;
+}
+
+#registration button[type="reset"] {
+    background-color: #ff9933;
+    color: #222;
+}
+
+#registration button[type="reset"]:hover {
+    background-color: #e67e22;
+}
+
+/* Footer */
+footer {
+    background-color: #542323;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 16px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 5px;
+    }
+
+    header a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    section:not(#home) {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    #schedule th,
+    #schedule td {
+        padding: 9px;
+        font-size: 14px;
+    }
+
+    #registration button {
+        margin-bottom: 10px;
+    }
+}
