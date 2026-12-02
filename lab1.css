@@ -1,5 +1,4 @@
 
-/* General Styling */
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +13,6 @@ body {
     line-height: 1.6;
 }
 
-/* Navigation Bar */
 header {
     background-color: #8e1b1b;
     padding: 18px;
@@ -37,7 +35,6 @@ header a:hover {
     color: #ffd166;
 }
 
-/* Home Section */
 #home {
     text-align: center;
     padding: 60px 20px;
@@ -67,7 +64,6 @@ header a:hover {
     color: #542323;
 }
 
-/* Common Section Styling */
 section:not(#home) {
     max-width: 1000px;
     margin: 35px auto;
@@ -85,7 +81,6 @@ section h2 {
     padding-bottom: 8px;
 }
 
-/* About Section */
 #about p {
     font-size: 17px;
     margin-bottom: 10px;
@@ -104,7 +99,6 @@ section h2 {
     color: #e67e22;
 }
 
-/* Schedule Table */
 #schedule table {
     width: 100%;
     border-collapse: collapse;
@@ -131,7 +125,6 @@ section h2 {
     background-color: #ffe1bb;
 }
 
-/* Registration Form */
 #registration form {
     margin-top: 20px;
 }
@@ -173,8 +166,6 @@ section h2 {
     resize: vertical;
     max-width: 100%;
 }
-
-/* Buttons */
 #registration button {
     padding: 12px 25px;
     margin-right: 10px;
@@ -204,7 +195,7 @@ section h2 {
     background-color: #e67e22;
 }
 
-/* Footer */
+
 footer {
     background-color: #542323;
     color: white;
@@ -214,7 +205,7 @@ footer {
     margin-top: 40px;
 }
 
-/* Responsive Design */
+
 @media (max-width: 600px) {
     header {
         padding: 15px 5px;
